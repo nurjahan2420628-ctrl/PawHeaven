@@ -1,0 +1,42 @@
+:root{--green:#285b47;--dark:#223d33;--line:#e2e6df}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Inter,sans-serif;background:#f6f7f2;color:var(--dark);font-size:14px}
+a{color:var(--green);font-weight:600;text-decoration:none}
+header{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;padding:20px 40px;background:#fff;border-bottom:1px solid var(--line)}
+.logo{display:flex;align-items:center;gap:10px;font:400 22px 'Chelsea Market',cursive;color:var(--dark)}
+.logo img{width:36px}
+nav{display:flex;align-items:center;gap:16px}
+nav small{color:#77807b;margin-right:8px}
+.btn{display:inline-block;padding:11px 16px;min-width:100px;border:1px solid var(--green);border-radius:5px;background:var(--green);color:#fff;font:600 14px Inter,sans-serif;text-align:left;cursor:pointer}
+.btn.line{background:#fff;color:var(--green);border-color:var(--line)}
+main{max-width:1440px;margin:auto;padding:32px 40px}
+.title{display:flex;align-items:center;gap:40px;margin-bottom:56px}
+.title a{font-size:36px;color:#000;padding:0 20px;border-right:1px solid #000}
+h1{font-size:clamp(26px,3vw,34px)}
+h2{font-size:18px}
+.box{background:#fff;border-radius:8px}
+#search{display:grid;grid-template-columns:2fr 1fr 196px;gap:12px;padding:9px 12px;margin-bottom:28px}
+input,select{padding:11px 14px;border:1px solid var(--line);border-radius:5px;background:#fff;color:var(--dark);font:inherit}
+.layout{display:grid;grid-template-columns:252px 1fr;gap:32px;align-items:start}
+#filters{display:flex;flex-direction:column;gap:20px;padding:22px 20px 28px}
+.row{display:flex;justify-content:space-between;align-items:center;gap:12px}
+[type=reset]{border:0;background:none;color:var(--green);font-weight:600;cursor:pointer}
+label{display:flex;flex-direction:column;gap:8px;font-size:11px;color:#6b746f}
+label select{border:0;background:#f7f9f5;font-size:13px}
+hr{border:0;border-top:1px solid var(--line);margin:8px 0}
+section>.row{margin:-7px 0 20px}
+#sort{min-width:196px}
+#pets{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,420px),1fr));gap:20px 24px}
+article{background:#fff;border-radius:8px;padding:10px}
+article img{display:block;width:100%;aspect-ratio:506/134;object-fit:cover;border-radius:5px}
+article .row{padding:16px 36px 16px 12px}
+article h3{font-size:22px}
+article .row button{border:0;background:none;color:var(--green);font:600 12px Inter,sans-serif;cursor:pointer}
+article p{padding:0 12px;line-height:1.8;font-weight:300}
+footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:36px;padding:28px 20px;border-top:1px solid var(--line)}
+footer span{color:var(--green)}
+dialog{margin:auto;width:min(90%,380px);padding:28px;border:0;border-radius:10px;text-align:center;color:var(--dark)}
+dialog::backdrop{background:#0008}
+dialog p{margin:10px 0 20px}
+dialog .btn{display:block;width:100%;margin-top:8px;text-align:center}
+@media(max-width:800px){#search,.layout{grid-template-columns:1fr}header,main{padding-inline:16px}}

@@ -1,0 +1,35 @@
+:root{--green:#244c3d;--cream:#f8f7ef;--pale:#e7efdc;--muted:#66716b}
+*{margin:0;padding:0;box-sizing:border-box}
+body{display:grid;grid-template-columns:1fr 1fr;min-height:100vh;font-family:Figtree,sans-serif;color:var(--green);background:var(--cream);line-height:1.5}
+h1,h2{font-family:'DM Serif Text',serif;font-weight:400}
+h1{font-size:48px}
+h2{font-size:38px}
+a{color:var(--green);font-weight:600}
+p{color:var(--muted)}
+aside{display:flex;flex-direction:column;justify-content:center;gap:28px;padding:48px;background:var(--pale);text-align:center}
+aside img{width:100%;max-width:560px;margin:auto}
+main{display:flex;flex-direction:column;padding:28px 40px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font:400 26px 'Chelsea Market',cursive}
+.logo img{width:36px;height:36px}
+form{width:100%;max-width:400px;margin:auto}
+fieldset{display:flex;gap:8px;border:0;margin:24px 0}
+legend{font-weight:600;margin-bottom:8px}
+fieldset label{flex:1;cursor:pointer}
+fieldset input{position:absolute;opacity:0}
+fieldset span{display:block;text-align:center;padding:9px 4px;border-radius:30px;background:var(--pale);font-size:14px}
+fieldset input:checked+span{background:var(--green);color:#fff}
+fieldset input:focus-visible+span{outline:2px solid #87a374;outline-offset:2px}
+form>label{display:block;font-weight:600;margin:14px 0 6px}
+input[type=email],.pass{width:100%;border:1px solid #cfd8c8;border-radius:12px;background:#fff}
+input[type=email],.pass input{padding:13px 16px;font:inherit}
+.pass{display:flex}
+.pass input{flex:1;min-width:0;border:0;background:none}
+.pass button{border:0;background:none;color:var(--green);font-weight:600;padding:0 16px;cursor:pointer}
+.row{display:flex;justify-content:space-between;margin:16px 0 22px;font-size:14px}
+.btn{width:100%;padding:14px;border:0;border-radius:40px;background:var(--green);color:#fff;font:600 16px Figtree,sans-serif;cursor:pointer}
+output{display:block;min-height:24px;margin:10px 0;font-size:14px;text-align:center}
+form>p:last-child{text-align:center}
+@media(max-width:860px){body{grid-template-columns:1fr}aside{display:none}}
+input[type=text],input[type=tel]{width:100%;padding:13px 16px;font:inherit;border:1px solid #cfd8c8;border-radius:12px;background:#fff}
+form>label.check{display:flex;gap:8px;font-weight:400;font-size:14px;margin:16px 0 20px}
+[hidden]{display:none!important}

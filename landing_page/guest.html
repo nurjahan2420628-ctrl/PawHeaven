@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PawHaven | Browse pets</title>
+<link href="https://fonts.googleapis.com/css2?family=Chelsea+Market&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="guest.css">
+</head>
+<body>
+<header>
+  <a href="web.html" class="logo"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACQAAAAkCAYAAADhAJiYAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAOdEVYdFNvZnR3YXJlAEZpZ21hnrGWYwAAA+lJREFUeAHNmEtMVFcYx//nzgVulBIMIyZtUqcFzbgAbE0amtR20mIc3DiwaROIysYuoCltN6W1AZIqulEScaEbRpT42MywcoyjwUeCbxEXQAQFIybqmIxvUeH4fQeGIDDM3Ivj8EtO7rl37pn7P9/5n6fALDg8rkwj3fidsi4IOCCFAxYQEGGJ0U4hRZsckf6ew4GB6O/OgPMXtwM6mulnFxKBlF6MoH4mYbapD1aUFVcLm3aIdSFRCLFSamKTPS9n+NGN/vOIJshZ7q6ll7dT1kCCoaYxhBBue34uQl19p6cJ4siMi/nICFdWXs7jSKSUh9gzQteuSchMJAEJhMVb+RV7SlNPbKhLlhiGopIJXTSr/FiPErcxD3ilv1ykC5vwSJhnw9r18KwuUvmW423wnw1irhhvjWqbvSC3gQLlMFOQhdRV/AYjNQ0ZC9OxrvAHPH3xDNf7e5XQ2ooq/PzjOgy/eYOeO7dM/LOAbXH+8kaY7OYNm/9EamoKSrdU4cipYyhZvQafLl5CAl5HFRoX1FTanMwsx9M4G9d68IQElGyppFRFYp7D8/0axA1NTxos4Dt7AhkL0uHbuodSEz5ZsBAHAv6oQs2gx/PSVANz4tpvoIgogedOkMigElZT/qsSykwTGgfCWV48a11YCHuGBUQ+0nBwrxI1EyX0/mShHCkzvTGmIN//TWTYbGVgbmS+vxu6j9J/qxALs5Vh4veQBV9YMXlMD7GB5+oLMxWJKSiagSPi1Bhkz1b3PAhe6u7CUOgBrFYmpoei8dOqQvLHX+ojkxl6eB8NrXtx8srYumuqyVsCbfjggj6zL0FwV7OKXMtxP3xngmpkdn7+BSpLy5TIjdv+Rs+gmWljjLjGoalUlpSpa82+nRSJDpUfop7XPdivrvv/2QHPd0XYPrgPZrE0Uq9Y+qXqPRExk7nYfUN5qGjVt7CCJUGxyKAme/LyOaxgSVDwaoeay3ZX/0d+yp54rqaOss3qeupyh5W/Vh4apLTUTCHuut8481SzcGLfMGx2hputydcKs/Da2mbPX7ae8g4zBXnhxXPSPSVEIC0lFWm0BrpEQnYebVbJCrS2vkDd3l1H2VrMA6Qc/UMzdKMR8wSRIvxap9cfpnw7ko0Q3h5vZF+mywo+oUCSoC11GLbRes6rrXSosy+cVZA7TKZyIwlIiZreA4HAhCDmUVffeXv+ct5au/BREfW9rccmzhTeO/0Idd1szypY9liDKESCT0C4mVRkJomZJohRkfo65whGxSK6XYnEcJp8WxxppveEzlbKuYlORUZoqy3hoRoVSGl5D8ezwQB9rv2V/qJxwNsetQO9A+Z2olbeZNUGAAAAAElFTkSuQmCC" alt="">PawHaven</a>
+  <nav><small>Browsing as a guest</small><a href="../login/login.html" class="btn line">Log in</a><a href="../login/signup.html" class="btn">Create account</a></nav>
+</header>
+<main>
+  <div class="title"><a href="web.html" aria-label="Back to home">←</a><h1>Find a friend. Change a life.</h1></div>
+  <form id="search" class="box">
+    <input id="query" placeholder="Search by name or breed..." aria-label="Name or breed">
+    <input id="location" placeholder="Location" aria-label="Location">
+    <button class="btn">Search pets</button>
+  </form>
+  <div class="layout">
+    <form id="filters" class="box">
+      <div class="row"><h2>Filter pets</h2><button type="reset">Reset</button></div>
+      <label>Pet type<select id="type"><option value="">All pets</option><option value="dog">Dogs</option><option value="cat">Cats</option></select></label>
+      <label>Age<select id="age"><option value="">Any age</option><option value="young">Under 1 year</option><option value="adult">1 year and over</option></select></label>
+      <label>Sex<select id="sex"><option value="">Any</option><option>Male</option><option>Female</option></select></label>
+      <label>Adoption status<select id="status"><option value="">All statuses</option><option>Available</option><option>Pending</option></select></label>
+      <button class="btn">Apply filters</button>
+      <hr>
+      <a href="../login/signup.html">Create a free account →</a>
+    </form>
+    <section>
+      <div class="row"><b id="count" aria-live="polite"></b>
+        <select id="sort" aria-label="Sort"><option value="new">Newest arrivals</option><option value="age">Youngest first</option><option value="name">Name A–Z</option></select>
+      </div>
+      <div id="pets"></div>
+    </section>
+  </div>
+  <footer><span>Browse freely. Sign in when you’re ready to apply.</span><a href="mailto:help@pawhaven.example">Help &amp; support</a></footer>
+</main>
+<dialog>
+  <h2></h2><p></p>
+  <a href="login/login.html" class="btn">Sign in to apply</a>
+  <form method="dialog"><button class="btn line">Close</button></form>
+</dialog>
+<script src="guest.js"></script>
+</body>
+</html>
