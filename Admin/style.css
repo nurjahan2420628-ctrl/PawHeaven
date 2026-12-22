@@ -1,0 +1,1171 @@
+/* ==========================================================
+   PawHaven admin - shared stylesheet
+   Only classes are used (no ids).
+   ========================================================== */
+
+
+/* ---------- Colors ---------- */
+
+:root {
+    --green-dark: #285a45;
+    --green-medium: #8fb59b;
+    --green-light: #e1eadd;
+    --green-bar: #b9cfbb;
+
+    --page-bg: #f4f5f0;
+    --white: #ffffff;
+    --border: #e6e9e2;
+    --field-bg: #f4f5f0;
+
+    --text-dark: #1f3d2f;
+    --text-muted: #6c7a72;
+
+    --orange-bg: #fbe8d0;
+    --orange-text: #a8651d;
+    --orange-fill: #d9b47c;
+}
+
+
+/* ---------- Reset ---------- */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Inter", Arial, sans-serif;
+    font-size: 14px;
+    color: var(--text-dark);
+    background-color: var(--page-bg);
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+input {
+    font-family: inherit;
+    font-size: 13px;
+    color: var(--text-dark);
+}
+
+
+/* ==========================================================
+   Layout: sidebar + main area
+   ========================================================== */
+
+.app {
+    display: flex;
+    min-height: 100vh;
+}
+
+.sidebar {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 240px;
+    flex-shrink: 0;
+    padding: 24px 20px;
+    background-color: var(--white);
+    border-right: 1px solid var(--border);
+}
+
+.main {
+    flex: 1;
+    min-width: 0;
+}
+
+.content {
+    padding: 40px;
+}
+
+
+/* ---------- Sidebar ---------- */
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 28px;
+}
+
+.logo-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    font-size: 18px;
+    border-radius: 10px;
+    background-color: var(--green-dark);
+    filter: saturate(0) brightness(1.6);
+}
+
+.logo-text {
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.sidebar-label {
+    margin-bottom: 28px;
+    font-size: 10px;
+    letter-spacing: 0.5px;
+    color: var(--text-muted);
+}
+
+.sidebar-section {
+    margin-bottom: 14px;
+    font-size: 10px;
+    letter-spacing: 0.5px;
+    color: var(--text-muted);
+}
+
+.nav-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 6px;
+    padding: 12px;
+    font-size: 13px;
+    border-radius: 8px;
+}
+
+.nav-item-active {
+    font-weight: 600;
+    background-color: var(--green-light);
+}
+
+.nav-icon {
+    width: 20px;
+    text-align: center;
+    font-size: 16px;
+    color: var(--green-dark);
+}
+
+.sidebar-help {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 16px;
+    padding: 12px;
+    font-size: 13px;
+}
+
+.sidebar-user {
+    padding: 16px 12px 0;
+    border-top: 1px solid var(--border);
+}
+
+.user-name {
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.user-role {
+    margin-top: 2px;
+    font-size: 11px;
+    color: var(--text-muted);
+}
+
+
+/* ---------- Top bar ---------- */
+
+.topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 64px;
+    padding: 0 40px;
+    font-size: 12px;
+    background-color: var(--white);
+    border-bottom: 1px solid var(--border);
+}
+
+.breadcrumb {
+    display: flex;
+    gap: 8px;
+}
+
+.breadcrumb-parent {
+    color: var(--text-muted);
+}
+
+.breadcrumb-current {
+    font-weight: 600;
+}
+
+.topbar-user {
+    font-weight: 500;
+}
+
+
+/* ---------- Page header ---------- */
+
+.page-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    margin-bottom: 24px;
+}
+
+.page-title {
+    font-size: 32px;
+    font-weight: 700;
+}
+
+.page-subtitle {
+    margin-top: 8px;
+    font-size: 13px;
+    color: var(--text-muted);
+}
+
+
+/* ==========================================================
+   Reusable parts
+   ========================================================== */
+
+/* ---------- Buttons ---------- */
+
+.button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 20px;
+    font-size: 12px;
+    font-weight: 600;
+    border-radius: 6px;
+}
+
+.button-primary {
+    color: var(--white);
+    background-color: var(--green-dark);
+}
+
+.button-outline {
+    color: var(--text-dark);
+    background-color: var(--white);
+    border: 1px solid var(--border);
+}
+
+.button-full {
+    width: 100%;
+}
+
+
+/* ---------- Cards ---------- */
+
+.card {
+    padding: 24px;
+    border-radius: 12px;
+    background-color: var(--white);
+}
+
+.card-title {
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.card-subtitle {
+    margin-top: 4px;
+    font-size: 12px;
+    color: var(--text-muted);
+}
+
+.card-gap {
+    margin-bottom: 24px;
+}
+
+
+/* ---------- Stat cards ---------- */
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-bottom: 24px;
+}
+
+.stat-card {
+    padding: 20px;
+    border-radius: 12px;
+    background-color: var(--white);
+}
+
+.stat-label {
+    font-size: 12px;
+    color: var(--text-muted);
+}
+
+.stat-value {
+    margin-top: 10px;
+    font-size: 32px;
+    font-weight: 700;
+}
+
+.stat-note {
+    margin-top: 12px;
+    font-size: 11px;
+    color: var(--green-dark);
+}
+
+
+/* ---------- Two column layouts ---------- */
+
+.two-column {
+    display: grid;
+    gap: 24px;
+    align-items: start;
+}
+
+.two-column-shelters {
+    grid-template-columns: 1fr 360px;
+}
+
+.two-column-stats {
+    grid-template-columns: 1fr 340px;
+}
+
+.two-column-reports {
+    grid-template-columns: 400px 1fr;
+}
+
+.two-column-pdf {
+    grid-template-columns: 360px 1fr;
+}
+
+.two-column-quiz {
+    grid-template-columns: 340px 1fr;
+}
+
+
+/* ---------- Form fields ---------- */
+
+.field {
+    margin-bottom: 18px;
+}
+
+.field-label {
+    margin-bottom: 8px;
+    font-size: 12px;
+    color: var(--text-muted);
+}
+
+.field-box {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 14px;
+    font-size: 13px;
+    border-radius: 6px;
+    background-color: var(--field-bg);
+}
+
+.field-box-white {
+    background-color: var(--white);
+    border: 1px solid var(--border);
+}
+
+.field-arrow {
+    font-size: 11px;
+    color: var(--text-muted);
+}
+
+.field-row {
+    display: flex;
+    gap: 12px;
+}
+
+.field-row .radio-box {
+    flex: 1;
+}
+
+
+/* ---------- Radio and checkbox ---------- */
+
+.radio-box {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 14px;
+    font-size: 13px;
+    border-radius: 6px;
+    border: 1px solid var(--border);
+}
+
+.radio-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    border: 1px solid var(--green-dark);
+}
+
+.radio-dot-selected {
+    background-color: var(--green-dark);
+}
+
+.checkbox-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+    font-size: 12px;
+}
+
+.checkbox {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 14px;
+    height: 14px;
+    font-size: 10px;
+    color: var(--white);
+    border-radius: 3px;
+    background-color: var(--green-dark);
+}
+
+
+/* ---------- Tables (built with divs) ---------- */
+
+.table-head {
+    display: grid;
+    align-items: center;
+    padding: 12px 14px;
+    font-size: 12px;
+    color: var(--text-muted);
+    border-bottom: 1px solid var(--border);
+}
+
+.table-row {
+    display: grid;
+    align-items: center;
+    padding: 16px 14px;
+    font-size: 13px;
+    border-bottom: 1px solid var(--border);
+}
+
+.table-row-active {
+    background-color: var(--green-light);
+}
+
+.cell-bold {
+    font-weight: 700;
+}
+
+.cell-green {
+    font-weight: 700;
+    color: var(--green-dark);
+}
+
+.cell-link {
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.cell-right {
+    text-align: right;
+}
+
+
+/* ---------- Badges ---------- */
+
+.badge {
+    display: inline-block;
+    padding: 5px 10px;
+    font-size: 11px;
+    border-radius: 4px;
+}
+
+.badge-active {
+    background-color: var(--green-light);
+}
+
+.badge-pending {
+    color: var(--orange-text);
+    background-color: var(--orange-bg);
+}
+
+
+/* ---------- Progress bars ---------- */
+
+.progress-track {
+    height: 6px;
+    border-radius: 3px;
+    background-color: var(--green-light);
+}
+
+.progress-fill {
+    height: 100%;
+    border-radius: 3px;
+    background-color: var(--green-dark);
+}
+
+.fill-86 { width: 86%; }
+.fill-61 { width: 62%; }
+.fill-31 { width: 31%; background-color: var(--green-medium); }
+.fill-8  { width: 8%;  background-color: var(--orange-fill); }
+
+
+/* ---------- Filters and tabs ---------- */
+
+.filter-row {
+    display: flex;
+    gap: 12px;
+    margin: 20px 0;
+}
+
+.search-input {
+    flex: 1;
+    padding: 12px 14px;
+    border-radius: 6px;
+    border: 1px solid var(--border);
+}
+
+.filter-select {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    min-width: 150px;
+    padding: 12px 14px;
+    font-size: 13px;
+    border-radius: 6px;
+    border: 1px solid var(--border);
+}
+
+.tabs {
+    display: flex;
+    gap: 28px;
+    margin-bottom: 8px;
+    border-bottom: 1px solid var(--border);
+}
+
+.tab {
+    padding-bottom: 12px;
+    font-size: 12px;
+    color: var(--text-muted);
+}
+
+.tab-active {
+    font-weight: 600;
+    color: var(--text-dark);
+    border-bottom: 2px solid var(--green-dark);
+}
+
+.pagination {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 24px;
+    font-size: 12px;
+    color: var(--text-muted);
+}
+
+.page-numbers {
+    display: flex;
+    gap: 12px;
+    color: var(--text-dark);
+}
+
+
+/* ==========================================================
+   Screen 1: Manage shelters
+   ========================================================== */
+
+.shelter-columns {
+    grid-template-columns: 2.2fr 0.8fr 1fr 1fr 0.8fr;
+}
+
+.detail-name {
+    margin: 22px 0 6px;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.detail-meta {
+    padding-bottom: 18px;
+    margin-bottom: 18px;
+    font-size: 11px;
+    color: var(--text-muted);
+    border-bottom: 1px solid var(--border);
+}
+
+.detail-capacity-text {
+    margin-bottom: 8px;
+    font-size: 12px;
+}
+
+.detail-buttons {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 12px;
+    margin-top: 24px;
+}
+
+
+/* ==========================================================
+   Screen 2: Adoption statistics
+   ========================================================== */
+
+.page-filters {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 24px;
+}
+
+.page-filters-updated {
+    margin-left: auto;
+    font-size: 11px;
+    color: var(--text-muted);
+}
+
+.bar-chart {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-around;
+    height: 220px;
+    margin-top: 28px;
+    padding: 0 20px;
+    border-bottom: 1px solid var(--border);
+}
+
+.bar-column {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 6px;
+    width: 40px;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.bar {
+    width: 100%;
+    border-radius: 4px 4px 0 0;
+    background-color: var(--green-bar);
+}
+
+.bar-highlight {
+    background-color: var(--green-dark);
+}
+
+.bar-142 { height: 95px; }
+.bar-168 { height: 112px; }
+.bar-194 { height: 129px; }
+.bar-216 { height: 144px; }
+.bar-242 { height: 161px; }
+.bar-286 { height: 191px; }
+
+.bar-labels {
+    display: flex;
+    justify-content: space-around;
+    padding: 10px 20px 0;
+    font-size: 11px;
+    color: var(--text-muted);
+}
+
+.bar-label {
+    width: 40px;
+    text-align: center;
+}
+
+.species-item {
+    margin-top: 22px;
+}
+
+.species-top {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 8px;
+    font-size: 12px;
+}
+
+.species-name {
+    font-weight: 600;
+}
+
+.species-value {
+    color: var(--text-muted);
+}
+
+.performance-columns {
+    grid-template-columns: 2fr 1fr 1fr;
+}
+
+.insight-card {
+    padding: 24px;
+    border-radius: 12px;
+    background-color: var(--green-light);
+}
+
+.insight-title {
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.insight-text {
+    margin-top: 16px;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.insight-strong {
+    margin-top: 16px;
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--green-dark);
+}
+
+.insight-note {
+    margin-top: 24px;
+    font-size: 11px;
+    color: var(--text-muted);
+}
+
+
+/* ==========================================================
+   Screen 3: Reports (CSV / PDF choice)
+   ========================================================== */
+
+.preview-card {
+    margin-top: 20px;
+    padding: 32px;
+    border-radius: 10px;
+    background-color: var(--page-bg);
+}
+
+.preview-eyebrow {
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+.preview-title {
+    margin: 14px 0 8px;
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.preview-meta {
+    font-size: 12px;
+    color: var(--text-muted);
+}
+
+.preview-stats {
+    display: flex;
+    gap: 56px;
+    margin-top: 32px;
+}
+
+.preview-stat-value {
+    font-size: 26px;
+    font-weight: 700;
+}
+
+.preview-stat-label {
+    margin-top: 4px;
+    font-size: 12px;
+    color: var(--text-muted);
+}
+
+.preview-status {
+    margin-top: 16px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.report-columns {
+    grid-template-columns: 2fr 1fr 1fr 1fr 1fr;
+}
+
+
+/* ==========================================================
+   Screen 4: Reports (PDF preview)
+   ========================================================== */
+
+.pdf-panel {
+    padding: 24px 28px 40px;
+    border-radius: 12px;
+    background-color: var(--green-light);
+}
+
+.pdf-panel-top {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 24px;
+    font-size: 12px;
+}
+
+.pdf-panel-title {
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.pdf-paper {
+    width: 360px;
+    margin: 0 auto;
+    padding: 28px;
+    background-color: var(--white);
+    box-shadow: 0 2px 8px rgba(31, 61, 47, 0.12);
+}
+
+.pdf-title {
+    margin: 12px 0 6px;
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.pdf-stats {
+    display: flex;
+    gap: 28px;
+    margin-top: 16px;
+    padding-top: 16px;
+    border-top: 1px solid var(--border);
+}
+
+.pdf-stat-value {
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.pdf-section-title {
+    margin: 20px 0 10px;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.mini-chart {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-around;
+    height: 90px;
+    border-bottom: 1px solid var(--border);
+}
+
+.mini-column {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 3px;
+    width: 22px;
+    font-size: 7px;
+    font-weight: 600;
+}
+
+.mini-bar {
+    width: 100%;
+    background-color: var(--green-bar);
+}
+
+.mini-bar-highlight {
+    background-color: var(--green-dark);
+}
+
+.mini-142 { height: 35px; }
+.mini-168 { height: 41px; }
+.mini-194 { height: 47px; }
+.mini-216 { height: 53px; }
+.mini-242 { height: 59px; }
+.mini-286 { height: 70px; }
+
+.mini-labels {
+    display: flex;
+    justify-content: space-around;
+    padding-top: 4px;
+    font-size: 7px;
+    color: var(--text-muted);
+}
+
+.mini-label {
+    width: 22px;
+    text-align: center;
+}
+
+.pdf-species-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 6px 0;
+    font-size: 10px;
+    border-bottom: 1px solid var(--border);
+}
+
+.pdf-note {
+    margin-top: 16px;
+    padding: 10px 12px;
+    font-size: 10px;
+    border-radius: 4px;
+    background-color: var(--green-light);
+}
+
+.pdf-footer {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+    font-size: 8px;
+    color: var(--text-muted);
+}
+
+.recent-columns {
+    grid-template-columns: 1fr auto;
+}
+
+.recent-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 14px 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.recent-name {
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.recent-date {
+    margin-top: 4px;
+    font-size: 11px;
+    color: var(--text-muted);
+}
+
+
+/* ==========================================================
+   Screen 5: Quiz questions
+   ========================================================== */
+
+.generated-header {
+    display: flex;
+    justify-content: space-between;
+}
+
+.draft-label {
+    font-size: 12px;
+    color: var(--orange-text);
+}
+
+.question-card {
+    margin-top: 20px;
+    padding: 18px;
+    border-radius: 8px;
+    background-color: var(--page-bg);
+}
+
+.question-top {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 14px;
+}
+
+.question-number {
+    font-size: 12px;
+    color: var(--text-muted);
+}
+
+.question-title {
+    flex: 1;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.question-edit {
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.option {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 6px;
+    padding: 9px 12px;
+    font-size: 12px;
+    border-radius: 4px;
+}
+
+.option-correct {
+    font-weight: 600;
+    background-color: var(--green-light);
+}
+
+.option-tag {
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.review-note {
+    margin-top: 24px;
+    font-size: 12px;
+    color: var(--text-muted);
+}
+
+.quiz-footer {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 24px;
+}
+
+
+/* ==========================================================
+   Small helpers
+   ========================================================== */
+
+.field-spacer {
+    height: 20px;
+}
+
+
+/* ==========================================================
+   Interactive parts (used by script.js)
+   ========================================================== */
+
+/* ---------- Clickable things ---------- */
+
+.button,
+.tab,
+.page-number,
+.table-row-selectable,
+.cell-link,
+.question-edit,
+.option,
+.radio-box,
+.checkbox-row {
+    cursor: pointer;
+}
+
+.button:hover {
+    opacity: 0.9;
+}
+
+.table-row-selectable:hover {
+    background-color: var(--green-light);
+}
+
+.hidden {
+    display: none !important;
+}
+
+
+/* ---------- Dropdown menus ---------- */
+
+.dropdown {
+    position: relative;
+    cursor: pointer;
+}
+
+.dropdown-menu {
+    display: none;
+    position: absolute;
+    top: calc(100% + 4px);
+    left: 0;
+    z-index: 20;
+    min-width: 100%;
+    padding: 6px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background-color: var(--white);
+    box-shadow: 0 6px 18px rgba(31, 61, 47, 0.12);
+}
+
+.dropdown-open .dropdown-menu {
+    display: block;
+}
+
+.dropdown-item {
+    padding: 9px 10px;
+    font-size: 13px;
+    white-space: nowrap;
+    border-radius: 6px;
+}
+
+.dropdown-item:hover {
+    background-color: var(--green-light);
+}
+
+
+/* ---------- Toast message ---------- */
+
+.toast {
+    position: fixed;
+    right: 32px;
+    bottom: 32px;
+    z-index: 50;
+    padding: 14px 20px;
+    font-size: 13px;
+    color: var(--white);
+    border-radius: 8px;
+    background-color: var(--green-dark);
+    opacity: 0;
+    transform: translateY(10px);
+    pointer-events: none;
+    transition: opacity 0.2s, transform 0.2s;
+}
+
+.toast-show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+/* ---------- Manage shelters ---------- */
+
+.badge-inactive {
+    color: var(--text-muted);
+    background-color: #ececec;
+}
+
+.page-number {
+    padding: 2px 4px;
+}
+
+.page-number-active {
+    font-weight: 700;
+    color: var(--green-dark);
+    text-decoration: underline;
+}
+
+.field-box-editable:focus {
+    outline: 2px solid var(--green-medium);
+    background-color: var(--white);
+}
+
+.empty-message {
+    padding: 40px 0;
+    text-align: center;
+    color: var(--text-muted);
+}
+
+
+/* ---------- Reports ---------- */
+
+.checkbox-off {
+    color: transparent;
+    background-color: var(--white);
+    border: 1px solid var(--green-dark);
+}
+
+
+/* ---------- Quiz questions ---------- */
+
+.option-left {
+    display: flex;
+    gap: 10px;
+}
+
+.option-letter {
+    font-weight: 600;
+    color: var(--text-muted);
+}
+
+.editing-text {
+    padding: 2px 6px;
+    border-radius: 4px;
+    outline: 1px dashed var(--green-medium);
+    background-color: var(--white);
+}

@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PawHaven | Manage shelters</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="app">
+
+        <!-- Sidebar -->
+        <div class="sidebar">
+
+            <div class="sidebar-top">
+
+                <div class="logo">
+                    <img class="logo-image" src="logo.svg" alt="PawHaven">
+                    <div class="logo-text">PawHaven</div>
+                </div>
+
+                <div class="sidebar-label">ADMIN WORKSPACE</div>
+                <div class="sidebar-section">PLATFORM</div>
+
+                <div class="nav">
+                    <a class="nav-item nav-item-active" href="manage-shelters.html">
+                        <div class="nav-icon">◈</div>
+                        <div class="nav-text">Manage shelters</div>
+                    </a>
+
+                    <a class="nav-item" href="adoption-statistics.html">
+                        <div class="nav-icon">▨</div>
+                        <div class="nav-text">Adoption statistics</div>
+                    </a>
+
+                    <a class="nav-item" href="reports.html">
+                        <div class="nav-icon">▤</div>
+                        <div class="nav-text">Reports</div>
+                    </a>
+
+                    <a class="nav-item" href="quiz-questions.html">
+                        <div class="nav-icon">?</div>
+                        <div class="nav-text">Quiz questions</div>
+                    </a>
+                </div>
+            </div>
+
+            <div class="sidebar-bottom">
+                <div class="sidebar-help">
+                    <div class="nav-icon">?</div>
+                    <div class="nav-text">Help &amp; support</div>
+                </div>
+
+                <div class="sidebar-user">
+                    <div class="user-name">Mehadi Hasan Samin</div>
+                    <div class="user-role">Platform administrator</div>
+                </div>
+            </div>
+
+        </div>
+
+
+        <!-- Main area -->
+        <div class="main">
+
+            <div class="topbar">
+                <div class="breadcrumb">
+                    <div class="breadcrumb-parent">Admin workspace /</div>
+                    <div class="breadcrumb-current">Manage shelters</div>
+                </div>
+                <div class="topbar-user">Administrator</div>
+            </div>
+
+            <div class="content">
+
+                <div class="page-header">
+                    <div class="page-header-text">
+                        <div class="page-title">Manage shelters</div>
+                        <div class="page-subtitle">A connected network. Better care for every pet.</div>
+                    </div>
+                    <div class="button button-primary">+ Add shelter</div>
+                </div>
+
+                <!-- Stat cards -->
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-label">Total shelters</div>
+                        <div class="stat-value">24</div>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-label">Active shelters</div>
+                        <div class="stat-value">21</div>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-label">Pending approval</div>
+                        <div class="stat-value">2</div>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-label">Pets in care</div>
+                        <div class="stat-value">648</div>
+                    </div>
+                </div>
+
+                <div class="two-column two-column-shelters">
+
+                    <!-- Shelter directory -->
+                    <div class="card">
+
+                        <div class="card-title">Shelter directory</div>
+                        <div class="card-subtitle">24 registered shelters</div>
+
+                        <div class="filter-row">
+                            <input class="search-input" type="text" placeholder="Search shelters...">
+
+                            <div class="filter-select">
+                                <div class="filter-text">All statuses</div>
+                                <div class="field-arrow">⌄</div>
+                            </div>
+
+                            <div class="filter-select">
+                                <div class="filter-text">Region</div>
+                                <div class="field-arrow">⌄</div>
+                            </div>
+                        </div>
+
+                        <div class="tabs">
+                            <div class="tab tab-active">All shelters 24</div>
+                            <div class="tab">Pending approval 2</div>
+                        </div>
+
+                        <div class="table-head shelter-columns">
+                            <div class="cell">Shelter</div>
+                            <div class="cell">Pets</div>
+                            <div class="cell">Capacity</div>
+                            <div class="cell">Status</div>
+                            <div class="cell">Action</div>
+                        </div>
+
+                        <div class="table-row table-row-active shelter-columns">
+                            <div class="cell cell-bold">Happy Tails Shelter</div>
+                            <div class="cell">86</div>
+                            <div class="cell">86 / 100</div>
+                            <div class="cell"><div class="badge badge-active">Active</div></div>
+                            <div class="cell cell-link">Manage</div>
+                        </div>
+
+                        <div class="table-row shelter-columns">
+                            <div class="cell cell-bold">Paws &amp; Hearts</div>
+                            <div class="cell">64</div>
+                            <div class="cell">64 / 80</div>
+                            <div class="cell"><div class="badge badge-active">Active</div></div>
+                            <div class="cell cell-link">Manage</div>
+                        </div>
+
+                        <div class="table-row shelter-columns">
+                            <div class="cell cell-bold">Second Chance Rescue</div>
+                            <div class="cell">72</div>
+                            <div class="cell">72 / 90</div>
+                            <div class="cell"><div class="badge badge-active">Active</div></div>
+                            <div class="cell cell-link">Manage</div>
+                        </div>
+
+                        <div class="table-row shelter-columns">
+                            <div class="cell cell-bold">Rescue Hall</div>
+                            <div class="cell">48</div>
+                            <div class="cell">48 / 60</div>
+                            <div class="cell"><div class="badge badge-active">Active</div></div>
+                            <div class="cell cell-link">Manage</div>
+                        </div>
+
+                        <div class="table-row shelter-columns">
+                            <div class="cell cell-bold">Safe Paws</div>
+                            <div class="cell">—</div>
+                            <div class="cell">0 / 50</div>
+                            <div class="cell"><div class="badge badge-pending">Pending</div></div>
+                            <div class="cell cell-link">Review</div>
+                        </div>
+
+                        <div class="pagination">
+                            <div class="pagination-text">Showing 1–5 of 24 shelters</div>
+                            <div class="page-numbers">
+                                <div class="page-number">←</div>
+                                <div class="page-number">1</div>
+                                <div class="page-number">2</div>
+                                <div class="page-number">3</div>
+                                <div class="page-number">4</div>
+                                <div class="page-number">5</div>
+                                <div class="page-number">→</div>
+                            </div>
+                        </div>
+
+                    </div>
+
+
+                    <!-- Shelter details -->
+                    <div class="card">
+
+                        <div class="card-title">Shelter details</div>
+
+                        <div class="detail-name">Happy Tails Shelter</div>
+                        <div class="detail-meta">SH-001 · Joined January 2025</div>
+
+                        <div class="field">
+                            <div class="field-label">Shelter name</div>
+                            <div class="field-box">Happy Tails Shelter</div>
+                        </div>
+
+                        <div class="field">
+                            <div class="field-label">Contact email</div>
+                            <div class="field-box">hello@happytails.org</div>
+                        </div>
+
+                        <div class="field">
+                            <div class="field-label">Location</div>
+                            <div class="field-box">Portland, Oregon</div>
+                        </div>
+
+                        <div class="field">
+                            <div class="field-label">Shelter manager</div>
+                            <div class="field-box">Sarah Mitchell</div>
+                        </div>
+
+                        <div class="field">
+                            <div class="field-label">Capacity</div>
+                            <div class="detail-capacity-text">86 of 100 spaces occupied</div>
+                            <div class="progress-track">
+                                <div class="progress-fill fill-86"></div>
+                            </div>
+                        </div>
+
+                        <div class="detail-buttons">
+                            <div class="button button-outline">Deactivate</div>
+                            <div class="button button-primary">Save changes</div>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
