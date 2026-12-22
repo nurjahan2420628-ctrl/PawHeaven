@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Eligibility quiz | PawHaven</title>
+  <link href="https://fonts.googleapis.com/css2?family=Irish+Grover&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <aside class="sidebar">
+    <a class="logo" href="#"><img src="assets/logo.png" alt="">PawHaven</a>
+    <p class="caption">ADOPTER WORKSPACE</p>
+    <p class="caption">YOUR NEXT CHAPTER</p>
+    <nav aria-label="Main">
+      <ul>
+          <li><a href="index.html"><img src="assets/pets.png" alt="">Browse pets</a></li>
+          <li><a href="quiz.html" class="active" aria-current="page"><img src="assets/quiz.png" alt="">Eligibility quiz</a></li>
+          <li><a href="applications.html"><img src="assets/applications.png" alt="">My applications</a></li>
+          <li><a href="recommended.html"><img src="assets/recommended.png" alt="">Recommended for you</a></li>
+          <li><a href="matching.html"><img src="assets/matching.png" alt="">Personality matching</a></li>
+          <li><a href="#"><img src="assets/boarding.png" alt="">Pet boarding</a></li>
+          </ul>
+    </nav>
+    <a class="help" href="#"><img src="assets/help.png" alt="">Help &amp; support</a>
+    <div class="user"><strong>Shaswati Mallik</strong><span>Adopter</span></div>
+  </aside>
+
+  <div class="page">
+    <header class="topbar"><span>Your workspace /</span><strong>Eligibility quiz</strong></header>
+
+    <main>
+      <h1>A little about you. A better match.</h1>
+
+      <section class="panel progress">
+        <strong>Eligibility quiz</strong><span>5 of 5 answered · Completed</span>
+        <progress value="5" max="5" aria-label="Quiz progress"></progress>
+      </section>
+
+      <div class="quiz-layout">
+        <div>
+          <form class="panel answers" id="quiz">
+            <h2>Your answers</h2>
+            <p class="note">You can retake the quiz if your circumstances change.</p>
+          <fieldset>
+            <legend><span>01</span>Are you at least 18 years old?</legend>
+            <div class="options">
+              <label><input type="radio" name="q1" checked>Yes</label>
+              <label><input type="radio" name="q1">No</label>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend><span>02</span>Does your home allow pets?</legend>
+            <div class="options">
+              <label><input type="radio" name="q2" checked>Yes, I own my home</label>
+              <label><input type="radio" name="q2">I need permission</label>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend><span>03</span>Can you cover food, routine vet care and emergencies?</legend>
+            <div class="options">
+              <label><input type="radio" name="q3" checked>Yes, I have a care budget</label>
+              <label><input type="radio" name="q3">Not yet</label>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend><span>04</span>How much daily time can you give a pet?</legend>
+            <div class="options">
+              <label><input type="radio" name="q4" checked>2–4 hours</label>
+              <label><input type="radio" name="q4">Less than 1 hour</label>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend><span>05</span>Do you currently share your home with other pets?</legend>
+            <div class="options">
+              <label><input type="radio" name="q5" checked>Yes, one friendly dog</label>
+              <label><input type="radio" name="q5">No other pets</label>
+            </div>
+          </fieldset>
+          </form>
+          <button class="retake" type="button" onclick="document.querySelectorAll('#quiz input').forEach(i => i.checked = false)">Retake quiz</button>
+        </div>
+
+        <aside>
+          <section class="complete">
+            <p class="tag">QUIZ COMPLETE</p>
+            <h2>Ready for the next step.</h2>
+            <p>Your answers meet the initial eligibility criteria. You can now explore matches and send an adoption application.</p>
+            <hr>
+            <h3>Every adoption is a thoughtful decision.</h3>
+            <p class="note">Final approval depends on the shelter’s review and the needs of each pet.</p>
+            <a class="button" href="recommended.html">View my recommendations →</a>
+          </section>
+          <section class="panel privacy">
+            <h3>Your home. Your pace.</h3>
+            <p class="note">These answers are only shared with shelters when you apply. They help start a conversation, not replace one.</p>
+            <p class="dates">Last completed: 12 November 2026<br>Estimated time to retake: 3 minutes</p>
+          </section>
+        </aside>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

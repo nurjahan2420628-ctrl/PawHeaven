@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My applications | PawHaven</title>
+  <link href="https://fonts.googleapis.com/css2?family=Irish+Grover&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <aside class="sidebar">
+    <a class="logo" href="#"><img src="assets/logo.png" alt="">PawHaven</a>
+    <p class="caption">ADOPTER WORKSPACE</p>
+    <p class="caption">YOUR NEXT CHAPTER</p>
+    <nav aria-label="Main">
+      <ul>
+          <li><a href="index.html"><img src="assets/pets.png" alt="">Browse pets</a></li>
+          <li><a href="quiz.html"><img src="assets/quiz.png" alt="">Eligibility quiz</a></li>
+          <li><a href="applications.html" class="active" aria-current="page"><img src="assets/applications.png" alt="">My applications</a></li>
+          <li><a href="recommended.html"><img src="assets/recommended.png" alt="">Recommended for you</a></li>
+          <li><a href="matching.html"><img src="assets/matching.png" alt="">Personality matching</a></li>
+          <li><a href="#"><img src="assets/boarding.png" alt="">Pet boarding</a></li>
+          </ul>
+    </nav>
+    <a class="help" href="#"><img src="assets/help.png" alt="">Help &amp; support</a>
+    <div class="user"><strong>Shaswati Mallik</strong><span>Adopter</span></div>
+  </aside>
+
+  <div class="page">
+    <header class="topbar"><span>Your workspace /</span><strong>My applications</strong></header>
+
+    <main>
+      <div class="title-row"><h1>Apply to adopt Buddy</h1><a class="outline" href="#">← My applications</a></div>
+      <ol class="panel steps"><li>✓ Your details</li><li>✓ Home &amp; care</li><li aria-current="step">3&nbsp; Review &amp; submit</li></ol>
+
+      <div class="apply-layout">
+        <form>
+          <section class="panel application">
+            <h2>Your application</h2>
+            <p class="note">Review your details before sending. All fields are required.</p>
+            <div class="fields">
+              <label>Full name<input type="text" value="Shaswati Mallik" required></label><label>Phone number<input type="tel" value="+8801557896315" required></label>
+              <label>Email address<input type="email" value="shaswatiMallik@gmail.com" required></label><label>City &amp; ZIP code<input type="text" value="Mirpur, Dhaka" required></label>
+            </div>
+            <div class="section-head"><h3>Your home &amp; care plan</h3><a href="#">Edit</a></div>
+            <div class="fields">
+              <label>Housing<input type="text" value="Owned house · Pets allowed" required></label><label>Other pets<input type="text" value="Cookie" required></label>
+              <label>Daily care time<input type="text" value="2–4 hours · Flexible work schedule" required></label><label>Veterinary budget<input type="text" value="Routine + emergency care planned" required></label>
+            </div>
+            <label class="why">Why would Buddy be a good fit?<textarea rows="3" required>I can offer daily walks, a secure yard and patient companionship.
+I would love to arrange a supervised introduction with Olive.</textarea></label>
+            <label class="confirm"><input type="checkbox" checked required>I confirm these details are accurate and agree to a shelter review.</label>
+            <p class="note">Submitting an application does not guarantee adoption.</p>
+          </section>
+          <div class="actions"><button class="outline" type="button">Save draft</button><button class="button" type="submit">Submit application</button></div>
+        </form>
+
+        <aside>
+          <section class="panel pet">
+            <img src="assets/cookie.png" alt="Cookie, Golden Retriever">
+            <div>
+              <h2>Cookie</h2>
+              <p class="note">Golden Retriever · 2 years · Male<br>Happy Tails Shelter · Portland, OR</p>
+              <dl><dt>Eligibility quiz</dt><dd>Completed</dd><dt>Application status</dt><dd class="draft">Draft</dd></dl>
+              <small>Pet ID: #PET-001</small>
+            </div>
+          </section>
+          <section class="next">
+            <h3>What happens next?</h3>
+            <ol><li>The shelter reviews your application.</li><li>A team member contacts you.</li><li>Meet Buddy and discuss the next steps.</li></ol>
+            <small>Track updates in My applications.</small>
+          </section>
+        </aside>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

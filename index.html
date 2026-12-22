@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Browse pets | PawHaven</title>
+  <link href="https://fonts.googleapis.com/css2?family=Irish+Grover&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <aside class="sidebar">
+    <a class="logo" href="#"><img src="assets/logo.png" alt="">PawHaven</a>
+    <p class="caption">ADOPTER WORKSPACE</p>
+    <p class="caption">YOUR NEXT CHAPTER</p>
+    <nav aria-label="Main">
+      <ul>
+          <li><a href="index.html" class="active" aria-current="page"><img src="assets/pets.png" alt="">Browse pets</a></li>
+          <li><a href="quiz.html"><img src="assets/quiz.png" alt="">Eligibility quiz</a></li>
+          <li><a href="applications.html"><img src="assets/applications.png" alt="">My applications</a></li>
+          <li><a href="recommended.html"><img src="assets/recommended.png" alt="">Recommended for you</a></li>
+          <li><a href="matching.html"><img src="assets/matching.png" alt="">Personality matching</a></li>
+          <li><a href="#"><img src="assets/boarding.png" alt="">Pet boarding</a></li>
+          </ul>
+    </nav>
+    <a class="help" href="#"><img src="assets/help.png" alt="">Help &amp; support</a>
+    <div class="user"><strong>Shaswati Mallik</strong><span>Adopter</span></div>
+  </aside>
+
+  <div class="page">
+    <header class="topbar"><span>Your workspace /</span><strong>Browse pets</strong></header>
+
+    <main>
+      <h1>Your next best friend is waiting.</h1>
+      <p class="intro">Meet pets from trusted shelters. Find the one who feels like family.</p>
+
+      <section class="banner">
+        <div>
+          <h2>A better match starts with you.</h2>
+          <p>Take the eligibility quiz to discover pets that fit your life.</p>
+        </div>
+        <a class="button" href="quiz.html">Take the quiz →</a>
+      </section>
+
+      <div class="content">
+        <form class="filters">
+          <h2>Find your companion</h2>
+          <label for="location">Location</label>
+          <input id="location" name="location" value="Portland, OR">
+          <label for="distance">Distance</label>
+          <select id="distance" name="distance"><option>Within 50 miles</option><option>Within 25 miles</option><option>Within 100 miles</option></select>
+          <label for="type">Pet type</label>
+          <select id="type" name="type"><option>All pets</option><option>Dogs</option><option>Cats</option></select>
+          <label for="age">Age</label>
+          <select id="age" name="age"><option>Any age</option><option>Under 1 year</option><option>1–3 years</option><option>4+ years</option></select>
+          <label for="status">Adoption status</label>
+          <select id="status" name="status"><option>All statuses</option><option>Available</option><option>Boarding</option><option>Medical care</option></select>
+          <button class="button" type="submit">Apply filters</button>
+          <button class="reset" type="reset">Reset filters</button>
+        </form>
+
+        <section class="results" aria-label="Pets">
+          <div class="toolbar">
+            <input type="search" placeholder="Search by name or breed..." aria-label="Search by name or breed">
+            <select aria-label="Sort pets"><option>Newest arrivals</option><option>Name A–Z</option></select>
+          </div>
+          <div class="summary"><span>4 pets near Portland</span><small>Showing all care statuses</small></div>
+          <div class="grid">
+          <article class="card">
+            <div class="photo">
+              <img src="assets/cookie.png" alt="Cookie, Golden Retriever">
+              <span class="badge available">Available</span>
+            </div>
+            <div class="card-head"><h3>Cookie</h3><a href="#">View profile ↗</a></div>
+            <p>Golden Retriever</p>
+            <p class="meta">2 years · Male</p>
+          </article>
+          <article class="card">
+            <div class="photo">
+              <img src="assets/lily.png" alt="Lily, Domestic Shorthair">
+              <span class="badge care">Boarding</span>
+            </div>
+            <div class="card-head"><h3>Lily</h3><a href="#">View profile ↗</a></div>
+            <p>Domestic Shorthair</p>
+            <p class="meta">1 year · Female</p>
+          </article>
+          <article class="card">
+            <div class="photo">
+              <img src="assets/biscuit.png" alt="Biscuit, French Bulldog">
+              <span class="badge care">Medical care</span>
+            </div>
+            <div class="card-head"><h3>Biscuit</h3><a href="#">View profile ↗</a></div>
+            <p>French Bulldog</p>
+            <p class="meta">3 years · Male</p>
+          </article>
+          <article class="card">
+            <div class="photo">
+              <img src="assets/leo.png" alt="Leo, Domestic Shorthair">
+              <span class="badge available">Available</span>
+            </div>
+            <div class="card-head"><h3>Leo</h3><a href="#">View profile ↗</a></div>
+            <p>Domestic Shorthair</p>
+            <p class="meta">8 months · Male</p>
+          </article>
+          </div>
+        </section>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
