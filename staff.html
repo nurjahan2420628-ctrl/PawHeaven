@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PawHaven · Shelter Workspace</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css"></head><body>
+<svg width="0" height="0" style="position:absolute"><defs>
+<symbol id="paw" viewBox="0 0 24 24"><circle cx="5" cy="10" r="1.6"/><circle cx="9.5" cy="5.5" r="1.6"/><circle cx="14.5" cy="5.5" r="1.6"/><circle cx="19" cy="10" r="1.6"/><path d="M12 11.5c-3 0-5.5 3-5.5 5.3 0 1.8 1.4 2.4 3 2.1 1-.2 1.6-.5 2.5-.5s1.5.3 2.5.5c1.6.3 3-.3 3-2.1 0-2.3-2.5-5.3-5.5-5.3z"/></symbol>
+<symbol id="clip" viewBox="0 0 24 24"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 2.5h6v3H9zM9 11h6M9 15h6"/></symbol>
+<symbol id="shield" viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6z"/><path d="M9 12l2 2 4-4"/></symbol>
+<symbol id="cal" viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M8 3v4M16 3v4M4 10h16M8 14h3"/></symbol>
+<symbol id="img" viewBox="0 0 24 24"><rect x="3.5" y="4.5" width="17" height="15" rx="2"/><circle cx="9" cy="10" r="1.5"/><path d="M4 18l5-4 4 3 3-2 4 3"/></symbol>
+<symbol id="help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 015 .5c0 1.5-2.5 2-2.5 3.5M12 17h.01"/></symbol>
+<symbol id="ck" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+<symbol id="up" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></symbol>
+<symbol id="dn" viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></symbol>
+<symbol id="rt" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+<symbol id="ne" viewBox="0 0 24 24"><path d="M7 17L17 7M8 7h9v9"/></symbol>
+</defs></svg>
+
+<aside class="side">
+  <div class="logo"><span class="mark"><svg class="i"><use href="#paw"/></svg></span><b>PawHaven</b></div>
+  <small class="ws">SHELTER WORKSPACE</small>
+  <nav>
+    <button class="nav" data-page="pets"><svg class="i"><use href="#paw"/></svg>Pet profiles</button>
+    <button class="nav" data-page="apps"><svg class="i"><use href="#clip"/></svg>Applications</button>
+    <button class="nav" data-page="vacc"><svg class="i"><use href="#shield"/></svg>Vaccination records</button>
+    <button class="nav" data-page="care"><svg class="i"><use href="#cal"/></svg>Daily care</button>
+    <button class="nav" data-page="board"><svg class="i"><use href="#img"/></svg>Boarding updates</button>
+  </nav>
+  <div class="side-bot">
+    <button class="nav"><svg class="i"><use href="#help"/></svg>Help &amp; support</button>
+    <div class="user"><div><b>NJ</b><span>Shelter staff</span></div><i class="chev"></i></div>
+  </div>
+</aside>
+
+<main>
+<header class="top">Workspace&nbsp;/&nbsp;<b id="crumb">Pet profiles</b></header>
+<div class="content">
+  <img class="deco deco-climb" src="data:image/png;base64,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" alt="">
+  <img class="deco deco-sit" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAPgAAAFUCAQAAACjcTmhAAAOTUlEQVR42u2d+3NTZR6Hn+TUlJRQoDeLZVOp1CJQLNaplwEvOCosu8646uq4M6yOM/InOe7ouqvjjreRVUEdXVkdFVakUrkUK1ChWqmWlnKtTXOS/YFSE5rWQs57zpvk8/yWk+R9T/Lk5Hzf2/cN/RVRSoT1FUi4kHAh4ULChYQLCRcSLiRcSLiQcCHhQsKFhEu4kHAh4ULChYQLCRcSLiRcSLiQcCHhQsKFhAsJl3Ah4ULChYQLCRcSLiRcSLiQcCHhQsKFhAsJl3Ah4ULChYQLCRcSLiRcSLiQcCHhQsKFhAsJFxIu4ULChYQLCRcSLiRcSLiQcCHhQsKFhAsJFxIu4ULChYQLCRcSLiRcSLiQcCHhQsKFhAsJFxIuJFzChYQLCRcSLiRcSLiQcCHhQsKFhAsJFxIuJFxIuIQLCRcSLiRcSLiQcCHhQsKFhAsJFxIuJFxIuIQLCRcSLiRcSLiQcCHhQsKFhAsJFxIuJFxIuJBwCRcSLiRcSLiQcCHhQsKFhAsJFxIuJFxIuJBwCRcSLiRcSLiQcCHhQsKFhAsJFxIuJFxIuJBwIeESLiRcSLiQcCHhQsKFhAsJFxIuJFxIuJBwIeESLiRcSLiQcCHhQsKFhAsJFxIuJFxIuJBwIeFCwiVcSLiQcCHhQsKFhAsJFxKeJ/UskdKZKSuiz/IIVYT5nL3SWvxXeDObWcgWzrJUUov/Cl/NrfzEmwBEJLXYhXfQTh/bAAjhSmpx/6WvoJ3+Cd1qdxS98Dru4CRvTz6+inFJLWbhDzDOKxmPUyQktXiFP4iTcXUDOLqHF6/wdurp5OdLjqYltVij9JsZZvcU3alZB3ttVHKU9yS8MHiUNK/mOD6bdngbq5nDEcLU6AovDJZRza4cx1PM+Y131nMfc+nnbeAJzkp4YXAng1P+zgHOE5vxffdwPad5g0EgTgXdEl4IPEKa13M+c4LrqWYo53NLWEeE7fRMPG7FzfkvoSjdMtZRy2fTPLcXuDvnMxvYwDmemdQNddP8MHSFW8VyWuib9q94kK9pYxMH6Mw42kEbDl9kHYsT5QsJL4S791m2zvD8DgbooIObGeU8UMZCmAjSsptlbundwQtP+BO4vPQbr+mllwXEuYYoEcb4Mmd49zv6QcLt5l6ivDOrV44wMuPMlybK2FeKwgspaKtiKf384ElZ1+NyTMJtj85TU+7EV8qiUozQC0t4NbX0eVZahAEJt5u7SXk20NGEw48Sbvv1/YNnpVXh0ivhNtMO/M+z0uaU7qh5oQiPc9rTMCsl4TaziKs8DNgggSPhNrOUFIc8LG+AMPUSbi9Xk/a0GdXHOCsk3F5inPS4xKFSXWdaGMKjU+am5ss+IrRIuK1tcDjlcZmHGSvNP/VCEL6QEOc8L/V7aiXcTipIM+p5qb04pbiWvBCER8HAdOJh0qXYNCsE4fNJMWJAuEuFhNuIuZwOroTbiGNkCfACQoxJuJ3CTVyJlTgMS7iNVBq4g0MdaQYl3EbKjYiJk5BwG2nG8XRo9CI1pai7EITfyJiBJQPNmpduJ7XU8p2Rn1HSSLkSnid3kWL7Fb97E4uneaaawyDhtrGImrzWh5xiXc7jD0AePyMJN8YaUryfx/t7ieWY6LCIhtJcZmS78GpqOJ5XCftwWT7l6EYSef2MJNwQtwI78yyjd8qI2FOEeRck3D4aGM67rbyfcm6ZfLSKzTi8k+f/RkFj7/rwNsr4Ku9SjpOknTZcwCHMiWmSAUl44Kxg1JO56C4n+JhlzOF0zkwQEm5JwFbpUU/YMFUMs0Oq7b6Ht5JivyclfU+EOom2XfgSRj0aFO0DGiTabuFxohkJ9PLjZ8aJS7TdwltxPUyaN1B6OZMLTfgiznhYWq/u4nYLbyTCtx6W102K66TaXuFLcT1uMZ/XXdxm4XHPFxYdoUqqbRW+gIjns816gA7JtlP4tTiepvcAGOIXbUJrq/BGkgamHx1nvmTbKXyhgbXg0A0Zw6QSbhFRDzMu/kofidJM8WG78BZChrKgHmGuul/sE16H63nIdoEuoE3CbRNeYywL6gin1P1in/AYp42V3UWE1RJuF+WeDptcGqmPcqOE23Y+Jw2W3k0FyyTcHmpxPE/Bl8kXJGmXcJva4CGjwuE7Kks1y6qdwtMkjdbwISnWSrgtOGAkY1Mmh4iVaupsO4Wb3pxie2nfx+0SXmYk5+Kl7CNWusrDJfiZdzJWuh0wdgkfBRb4UM9nRNgg4XYIj/hQTw8jxEtz7Mwu4WcJU+lLTe8SZr2EB80QKeb5UtMIPcRKsUVuW9CW9G1jiu2Msbz0pi/bJjzh4zqwDwmzUcKD5TTRrMcmA6s++phXalMbbRM+kBWlt/B7o7VtY5S20orWbRP+A2RkVosb36TifcKGf1QSPiP9JGiefFRvZI56JsfpoaKUOmHs61o9kRG2VfjQs76dM1yb8SOTcJ/ppnxiikILjoFM6VN5iRR3S3hQHCLBKuDCOvEeX+rcTRl/kvDg7uMX8qMu8nTP8Jno5BRXl8bUJxuFv0eYNqqIsNe3Ol8mNU1u9SLDabPxrOppppZyn5PYN7KAXl3hQbCVCA0+b1LRyRmair9v3dYZL924fO1znf8hzL0SHgyNjPjQBs/mOEepKvbUIHYKX0LM9+v7QriYYo2E+89qknwTSM2HqSjuGa12Cr/a00yMl8NHJCe6fSTcN+4kxceB1f4V0WIeI7cz9WaQ+3rvZoyVEu4fLZTTGegZdFHOzRLuF62MBtzf1ckorRLuF9UW7Pr7DdFiDd3C1l3fjk9DojOxk3SxXuO2CW9m1Ip9A/upLM6tcWwTXmXJNpG7oDgDN7uEx7kqsC6XbAYY5WoJN00TKWtGpA9SVoydrHYJr2fMmnP5gjRNEm6WmOGkXZfHiWKcDmFbUh+bhB/AKb6dUmzaXbiBMP1AFUuopYIYDpDExWWYU/zEMV/Pp5u1LGVXoI3UGvq8nZtvk/BxYCkdxAiRJEWSBC5pIpQzH4cQSU7SzyHPdz2ajrPEDNfwOPNw6c0xXbOV23AI0cZhPixG4VWswyXOOMMc5scp7fF6qqmlgZXcyCmOeLg36fQcp4UGg6tfNjGXFBGWUc+/sp5Zy8qJjHUpmrw8B1uEr6OZMCn6eXvalvHFZQltLOMmbmKQTsP97kdYxmJjwhuIEsIhTYoFbOC9yWc6WElqIr5ygKZiE76JGC6D1M1qJlsXXVTRSjPrOUsX+4yd1zHSLDRWevmE0hBh0sSpnbhVVdMOhAmZCK1tiNKfZi5JtvAZzLohNMwnPMd2XNbylMFYOmEwb9yv0zxChAhPTp+8nxChDN14+R9TZoHuMkZ5AYiTvswgqYceGrmNdlZxgJ0Gzu4cc4x98hFGiWaIrZuIzOeTzjiaJuHlkoygr/AnJnVDH6kr+AM9xitsYZjVPJmRO8IrzlBu8NN/myE2hMMaoP2Sqzvk7S0rWOEbqcCd0A3gXmHf1gBvsgWXu3jM47Rfpwkb7G/bQSIrqUkjsBAydnZyGfG2JyBI4YuJk85qYw5eksPp8ppQL/IxMR72NMNiYiJONkUXTobeudxHCCau8DQu8K63FQYpfB0hvs8aHesjlNcodDfP0UMTT3o27GE6Xf9uEhkZ4kMszdq3LcyHXi+4Ck54K3NJsDXr2B7cvNd2becNkqz3KOWe+e/nI8KTkp3JcC1NmhBfeT9YHJzwVYRy9I2fZ37eDaGfeYku4jzlQQa2qPHv4Tv6JoO0X6PzFHDARG9iUMLrqMTN0Ue836MRqh28yi88lHf63CjmN+XYxvmJazw0Gao59PCJicqCEr6SEEM5ju8hwbUedWu8TCcr+UuewlM5z9Nb3s96lMbhkKnsF0EJbwT253ymnzLPsq3sYgtz2ZzHboRR47kgLzQrj2S1vPu9HB+zQ3gEd5oFwe+R9DBN3gB/Y4i7ue+Khfsz6eoDEhM7trmc4i1zFQUjfDnODJvKHsTxNGvaG+ziOh67wh+mX2PvH+AALmleNllNMMLnwwybyn7Keeo93RS2k9eI8vRlt84XU8aPPn0nfQyShmmHhwta+DyYcdvod0h7nHpjiBf4ifsvsxfuOlx+8O1b+S/QbToZYTDC58KMG8MPcZAID3pc61t8SdNl/bU3kPBxrfoQR/nUdCXBCA/Bb0S/HzNEveejX7t5nflsnnWSzXm+Jf+8GLBSnMJnU+urnDOw69AgzzLC+lndMDpwfEz+adFXb4arfvMVL5LkUQM1v0oXq2Zxw1jBGV/Sd5eA8LPMrpf6eeZ5Gq1fZCdbqGfTjK9pITpN15CEXzYnYJYTFZ4zlK/tOM8QZjON076inSR7fP1WHqO6WIUPkvZlU9mZ+QcDbJxmn+ElLOCgz+czx4de+4CEH2OcqAXK32I3HTlHztfimm8iZXGL8Q19Ag3axnC4wYJb2i7eZvGUEbVVxHzWDTdwoJiF7wdL8hYf51kcNmdNlriVYbp9PYtFlPlTY1DC95AkRtyS0PVF+nloMm/TOkLmhien4Ta/uniCa4f3E+J2a1orW/mcNWwAamnhsB/hUxY17PCnouD2PDnEzZRzOtC8qpn8RB+3s4QbGOffPte9Adhd7Fc4dONwh0V9Ej/zDAuJ+fXVZxDnc7+qClL4J5ynnIctUn4LDoPc5fPOJxs55d8gbLBLjbaRpo57LNG9lJsY4HU+opnHfax3sZn5qbbdwwHOk2QxNYz7PAyZi1r+yGleA4b4kjZu5awvoduDnOPLUhEOA1RRxWJGAg7e6nmQJP+cfLyXedxCHYeMX91tZuew2SYcjnANlTT6dD3lppE/kOT5rGNHOUoHbXzHLwZr/jMH+L60hEMPi1hAI+X+fvRJWrmHMf6e44bTyTWsodJYJpm11JickpyL/wP+Vf97vJfpZQAAAABJRU5ErkJggg==" alt="">
+  <img class="deco deco-dog" src="data:image/png;base64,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" alt="">
+
+<!-- PET PROFILES -->
+<section class="page" id="pets">
+  <div class="head"><div><h1>Pet profiles</h1><p>Browse pets in your care and check their adoption, boarding, or care status.</p></div><button class="btn pri w128" id="addBtn">+ &nbsp;Add pet</button></div>
+  <div class="grid4">
+    <div class="card stat"><span>Pets in your care</span><div><strong>48</strong><em>+4 this month</em></div></div>
+    <div class="card stat"><span>Ready for adoption</span><div><strong>32</strong></div></div>
+    <div class="card stat"><span>Currently boarding</span><div><strong>12</strong></div></div>
+    <div class="card stat"><span>Need attention</span><div><strong>4</strong></div></div>
+  </div>
+  <div class="dir"><h3>Pet directory</h3><span>48 pets in your care</span></div>
+  <div class="split pets-split" id="petSplit">
+    <div>
+      <div class="tools">
+        <label class="search"><span>⌕</span><input placeholder="Search by name, breed or pet ID"></label>
+        <select class="w114"><option>All pets</option><option>Available</option><option>Boarding</option><option>Medical care</option></select>
+        <button class="btn w98">Filters &nbsp;≡</button>
+      </div>
+      <div class="pet-grid" id="petGrid"></div>
+      <div class="foot"><span>Showing 1–4 of 48 pets</span><div class="pager boxed"><a>←</a><a class="on">1</a><a>2</a><a>3</a><a>…</a><a>12</a><a>→</a></div></div>
+    </div>
+    <aside class="card panel" id="editPanel" hidden>
+      <div class="ph"><h3>Edit pet profile</h3><button class="x" id="closePanel">×</button></div>
+      <p class="sub" id="editSub"></p><hr>
+      <div class="f"><label>Pet name</label><input id="eName"></div>
+      <div class="two"><div class="f"><label>Species</label><select id="eSpecies"><option>Dog</option><option>Cat</option></select></div><div class="f"><label>Sex</label><select id="eSex"><option>Male</option><option>Female</option></select></div></div>
+      <div class="f"><label>Breed</label><input id="eBreed"></div>
+      <div class="two"><div class="f"><label>Age</label><input id="eAge"></div><div class="f"><label>Status</label><select id="eStatus"><option>Available</option><option>Boarding</option><option>Medical care</option></select></div></div>
+      <div class="f"><label id="eAboutL">About</label><textarea id="eAbout" class="soft"></textarea></div>
+      <div class="two"><button class="btn" id="cancelEdit">Cancel</button><button class="btn pri" id="saveEdit">Save changes</button></div>
+    </aside>
+  </div>
+</section>
+
+<!-- APPLICATIONS -->
+<section class="page" id="apps" hidden>
+  <div class="head"><div><h1>Applications</h1><p>Help every pet take the next step toward home.</p></div><button class="btn w170" id="exportApps"><svg class="i s"><use href="#dn"/></svg>Export as PDF</button></div>
+  <div class="card tabs" id="appTabs"></div>
+  <div class="split a-split">
+    <div class="card pad20"><label class="search"><span>⌕</span><input id="appSearch" placeholder="Search applicant or pet"></label><div id="appList"></div></div>
+    <div class="card pad24" id="appDetail"></div>
+  </div>
+</section>
+
+<!-- VACCINATION -->
+<section class="page" id="vacc" hidden>
+  <div class="head"><div><h1>Vaccination records</h1><p>Healthy pets, up-to-date protection. Keep every record in one place.</p></div><button class="btn w170" id="exportVac"><svg class="i s"><use href="#dn"/></svg>Export as PDF</button></div>
+  <div class="grid3">
+    <div class="card stat"><span>Up to date</span><div><strong id="nUp"></strong><em>Protected and ready</em></div></div>
+    <div class="card stat"><span>Due in 30 days</span><div><strong class="am" id="nSoon"></strong><em>Schedule a visit</em></div></div>
+    <div class="card stat"><span>Overdue</span><div><strong class="rd" id="nOver"></strong><em>Needs your attention</em></div></div>
+  </div>
+  <div class="alert" id="vAlert"><span id="vAlertText"></span><a id="viewOver">View overdue</a></div>
+  <div class="split v-split">
+    <div class="card pad20">
+      <div class="tools"><label class="search"><span>⌕</span><input id="vSearch" placeholder="Search pet or vaccine"></label><select class="w160" id="vFilter"><option>All statuses</option><option>Up to date</option><option>Due soon</option><option>Overdue</option></select></div>
+      <div class="vt" id="vacTable"></div>
+    </div>
+    <form class="card pad24" id="vForm">
+      <h3>Add vaccination record</h3><p class="sub">Select a record on the left to renew it.</p>
+      <div class="f"><label for="vPet">Pet</label><select id="vPet"></select></div>
+      <div class="f"><label for="vVac">Vaccine</label><select id="vVac"><option>Rabies</option><option>FVRCP</option><option>DHPP</option><option>Bordetella</option></select></div>
+      <div class="two"><div class="f"><label for="vDate">Date administered</label><input type="date" id="vDate" required></div><div class="f"><label for="vNext">Next due date</label><input type="date" id="vNext" required></div></div>
+      <div class="f"><label for="vVet">Veterinarian / clinic</label><input id="vVet" value="Dr. Olivia Reed · Greenwood Vet" required></div>
+      <div class="f"><label>Vaccination certificate (optional)</label>
+        <label class="drop zone" id="vDrop"><input type="file" id="vFile" accept=".pdf,image/*"><span><svg class="i s"><use href="#up"/></svg><b id="vFileName"></b></span><small>PDF or image, up to 10 MB</small></label></div>
+      <div class="two"><button type="button" class="btn" id="vCancel">Clear</button><button class="btn pri">Save record</button></div>
+    </form>
+  </div>
+</section>
+
+<!-- DAILY CARE -->
+<section class="page" id="care" hidden>
+  <div class="head"><div><h1>Daily care</h1><p>Live view of every feeding, dose and walk.</p></div>
+    <div class="date"><button id="dPrev" aria-label="Previous day">‹</button><button id="dToday"></button><button id="dNext" aria-label="Next day">›</button></div></div>
+  <div class="dc-hero">
+    <div class="ring" id="ring"><b id="ringPct"></b></div>
+    <div class="next"><small>Next up</small><h3 id="nextName"></h3><p id="nextWhen"></p></div>
+    <div class="meters" id="meters"></div>
+  </div>
+  <div class="split c-split">
+    <div class="card pad24">
+      <div class="tlh"><h3>Care timeline</h3><select id="fPet"></select><select id="fType"><option>All care</option><option>Feeding</option><option>Medication</option><option>Exercise</option></select></div>
+      <div class="dc-list" id="timeline"></div>
+    </div>
+    <form class="card pad24" id="careForm">
+      <h3>Log care activity</h3><p class="sub" id="logHint"></p>
+      <div class="seg" id="seg"><button type="button">Feeding</button><button type="button">Medication</button><button type="button">Exercise</button></div>
+      <div class="f"><label for="lPet">Pet</label><select id="lPet"></select></div>
+      <div class="f"><label for="lWhat" id="lLabel"></label><input id="lWhat" required></div>
+      <div class="two"><div class="f"><label for="lTime">Time</label><input type="time" id="lTime" required></div><div class="f" id="routeBox"><label for="lRoute">Route</label><select id="lRoute"><option>Oral</option><option>Injection</option><option>Topical</option></select></div></div>
+      <div class="f"><label for="lNote">Notes</label><textarea id="lNote" rows="2"></textarea></div>
+      <div class="two"><button type="button" class="btn" id="schedule">Schedule</button><button class="btn pri" id="saveLog">Mark done</button></div>
+    </form>
+  </div>
+</section>
+
+<!-- BOARDING -->
+<section class="page" id="board" hidden>
+  <div class="head"><div><h1>Boarding updates</h1><p>Share the little moments that give pet parents peace of mind.</p></div><select class="w192" id="bPet"></select></div>
+  <p class="card pad24" id="bEmpty" hidden>No pets are boarding. Set a pet’s status to Boarding in Pet profiles.</p>
+  <div id="bMain">
+    <div class="dc-hero">
+      <div class="ring" id="bRing"><b id="bPct"></b></div>
+      <div class="next"><small id="bParent"></small><h3 id="bName"></h3><p id="bDates"></p></div>
+      <div class="vitals" id="vitals"></div>
+    </div>
+    <div class="split c-split">
+      <div><div class="sh"><h3>Stay timeline</h3><small id="bCount"></small></div><div id="updates"></div></div>
+      <form class="card pad24" id="bForm">
+        <h3>New update</h3><p class="sub">Tap how they’re doing, then add a note.</p>
+        <div class="f"><label>Health</label><div class="seg" data-k="h"><button type="button">Good</button><button type="button">Needs attention</button></div></div>
+        <div class="f"><label>Appetite</label><div class="seg" data-k="a"><button type="button">Low</button><button type="button">Normal</button><button type="button">High</button></div></div>
+        <div class="f"><label>Mood</label><div class="seg" data-k="m"><button type="button">Relaxed</button><button type="button">Playful</button><button type="button">Sleepy</button></div></div>
+        <div class="f"><label for="uTitle">Title</label><input id="uTitle" required></div>
+        <div class="f"><label for="uText">Note</label><textarea id="uText" rows="3" required></textarea></div>
+        <label class="drop zone" id="uDrop"><input type="file" id="uFile" accept="image/*" multiple><span>Click or drag photos here</span><small>Up to 4 images, 10 MB each</small></label>
+        <div class="photos" id="uThumbs"></div>
+        <label class="chk"><input type="checkbox" id="uShare" checked><span></span><b id="shareText"></b></label>
+        <div class="two bt"><button type="button" class="btn" id="saveDraft">Save draft</button><button class="btn pri">Publish update</button></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+</div></main>
+<div class="modal" id="addModal" hidden>
+  <form class="card pad24 box" id="addForm">
+    <div class="ph"><h3>Add pet</h3><button type="button" class="x" id="addClose">×</button></div>
+    <p class="sub">Fill in the new pet’s details.</p>
+    <div class="f"><label for="aName">Pet name</label><input id="aName" required></div>
+    <div class="two"><div class="f"><label for="aSpecies">Species</label><select id="aSpecies"><option>Dog</option><option>Cat</option></select></div><div class="f"><label for="aSex">Sex</label><select id="aSex"><option>Male</option><option>Female</option></select></div></div>
+    <div class="two"><div class="f"><label for="aBreed">Breed</label><input id="aBreed" required></div><div class="f"><label for="aAge">Age</label><input id="aAge" placeholder="e.g. 2 years" required></div></div>
+    <div class="f"><label for="aStatus">Status</label><select id="aStatus"><option>Available</option><option>Boarding</option><option>Medical care</option></select></div>
+    <div class="f"><label for="aPhoto">Photo</label><input type="file" id="aPhoto" accept="image/png,image/jpeg"></div>
+    <div class="f"><label for="aAbout">About</label><textarea id="aAbout" rows="3"></textarea></div>
+    <div class="two"><button type="button" class="btn" id="addCancel">Cancel</button><button class="btn pri">Add pet</button></div>
+  </form>
+</div>
+<div class="toast" id="toast"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="script.js"></script>
+</body></html>
