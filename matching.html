@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Personality matching | PawHaven</title>
+  <link href="https://fonts.googleapis.com/css2?family=Irish+Grover&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <aside class="sidebar">
+    <a class="logo" href="#"><img src="assets/logo.png" alt="">PawHaven</a>
+    <p class="caption">ADOPTER WORKSPACE</p>
+    <p class="caption">YOUR NEXT CHAPTER</p>
+    <nav aria-label="Main">
+      <ul>
+          <li><a href="index.html"><img src="assets/pets.png" alt="">Browse pets</a></li>
+          <li><a href="quiz.html"><img src="assets/quiz.png" alt="">Eligibility quiz</a></li>
+          <li><a href="applications.html"><img src="assets/applications.png" alt="">My applications</a></li>
+          <li><a href="recommended.html"><img src="assets/recommended.png" alt="">Recommended for you</a></li>
+          <li><a href="matching.html" class="active" aria-current="page"><img src="assets/matching.png" alt="">Personality matching</a></li>
+          <li><a href="#"><img src="assets/boarding.png" alt="">Pet boarding</a></li>
+          </ul>
+    </nav>
+    <a class="help" href="#"><img src="assets/help.png" alt="">Help &amp; support</a>
+    <div class="user"><strong>Shaswati Mallik</strong><span>Adopter</span></div>
+  </aside>
+
+  <div class="page">
+    <header class="topbar"><span>Your workspace /</span><strong>Personality matching</strong></header>
+
+    <main>
+      <h1>Find a personality that feels like home.</h1>
+      <section class="home-summary profile">
+        <div><h3>Your personality profile</h3><p class="note">4 preferences selected · Separate from your eligibility quiz</p></div>
+        <a class="outline" href="recommended.html">View all recommendations</a>
+      </section>
+      <div class="apply-layout">
+        <form>
+          <section class="panel answers">
+            <h2 class="prompt">Tell us what companionship looks like to you.</h2>
+          <fieldset>
+            <legend><span>01</span>What is your ideal daily pace?</legend>
+            <div class="options three">
+              <label><input type="radio" name="p1" checked>Walks &amp; relaxed play</label>
+              <label><input type="radio" name="p1">Quiet &amp; cozy</label>
+              <label><input type="radio" name="p1">Always on an adventure</label>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend><span>02</span>What kind of companionship do you enjoy?</legend>
+            <div class="options three">
+              <label><input type="radio" name="p2" checked>Friendly &amp; social</label>
+              <label><input type="radio" name="p2">More independent</label>
+              <label><input type="radio" name="p2">A constant companion</label>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend><span>03</span>How much experience do you have caring for pets?</legend>
+            <div class="options three">
+              <label><input type="radio" name="p3" checked>Some experience</label>
+              <label><input type="radio" name="p3">First-time owner</label>
+              <label><input type="radio" name="p3">Very experienced</label>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend><span>04</span>Who will your new companion share a home with?</legend>
+            <div class="options three">
+              <label><input type="radio" name="p4" checked>One friendly dog</label>
+              <label><input type="radio" name="p4">No other pets</label>
+              <label><input type="radio" name="p4">Cats or other pets</label>
+            </div>
+          </fieldset>
+          </section>
+          <div class="actions"><button class="outline" type="reset">Reset preferences</button><button class="button" type="submit">Update my matches</button></div>
+        </form>
+        <aside>
+          <section class="panel pet suggested">
+            <img src="assets/cookie.png" alt="Cookie, Golden Retriever">
+            <div>
+              <p class="tag">SUGGESTED MATCH</p>
+              <h2>Cookie</h2>
+              <p class="note">Golden Retriever · 2 years · Male</p>
+              <p>Friendly, playful and always ready for a walk.</p>
+              <p class="note">A social companion for your daily routine.</p>
+              <a class="button" href="#">Meet Buddy →</a>
+            </div>
+          </section>
+          <section class="next reasons">
+            <h3>Why start here?</h3>
+            <ul><li>✓ Enjoys walks and shared playtime</li><li>✓ Gets along with other dogs</li></ul>
+            <p class="note">A supervised introduction with Olive and a shelter conversation are still essential.</p>
+          </section>
+        </aside>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

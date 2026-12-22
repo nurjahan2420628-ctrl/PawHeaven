@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pet boarding | PawHaven</title>
+  <link href="https://fonts.googleapis.com/css2?family=Irish+Grover&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <aside class="sidebar">
+    <a class="logo" href="#"><img src="assets/logo.png" alt="">PawHaven</a>
+    <p class="caption">ADOPTER WORKSPACE</p>
+    <p class="caption">YOUR NEXT CHAPTER</p>
+    <nav aria-label="Main">
+      <ul>
+          <li><a href="index.html"><img src="assets/pets.png" alt="">Browse pets</a></li>
+          <li><a href="quiz.html"><img src="assets/quiz.png" alt="">Eligibility quiz</a></li>
+          <li><a href="applications.html"><img src="assets/applications.png" alt="">My applications</a></li>
+          <li><a href="recommended.html"><img src="assets/recommended.png" alt="">Recommended for you</a></li>
+          <li><a href="matching.html"><img src="assets/matching.png" alt="">Personality matching</a></li>
+          <li><a href="boarding.html" class="active" aria-current="page"><img src="assets/boarding.png" alt="">Pet boarding</a></li>
+          </ul>
+    </nav>
+    <a class="help" href="#"><img src="assets/help.png" alt="">Help &amp; support</a>
+    <div class="user"><strong>Shaswati Mallik</strong><span>Adopter</span></div>
+  </aside>
+
+  <div class="page">
+    <header class="topbar"><nav class="bd-crumbs" aria-label="Breadcrumb"><span>Your workspace /</span><strong class="bd-now">Pet boarding</strong></nav></header>
+
+    <main class="bd-main bd-content">
+      <div class="bd-page-head">
+        <div>
+          <h1>Peace of mind while you’re away.</h1>
+          <p>Request trusted shelter care for your pet when you travel or take a vacation.</p>
+        </div>
+        <a class="bd-btn bd-btn-outline bd-requests-link" href="boarding-stay.html">My boarding requests</a>
+      </div>
+
+      <div class="bd-layout">
+        <div>
+          <form id="boarding-form" class="bd-card bd-form-card" action="#" method="post" enctype="multipart/form-data">
+            <h2>Request pet boarding</h2>
+
+            <div class="bd-fields">
+              <label class="bd-field">
+                <span>Your pet</span>
+                <span class="bd-chevron"><select name="pet">
+                  <option>Cookie · Dog · 3 years · Female</option>
+                </select></span>
+              </label>
+              <label class="bd-field">
+                <span>Preferred shelter</span>
+                <span class="bd-chevron"><select name="shelter">
+                  <option>Happy Tails Shelter</option>
+                </select></span>
+              </label>
+              <label class="bd-field">
+                <span>Drop-off date</span>
+                <span class="bd-chevron"><input type="text" name="dropoff" value="20 November 2026" size="16"></span>
+              </label>
+              <label class="bd-field">
+                <span>Pick-up date</span>
+                <span class="bd-chevron"><input type="text" name="pickup" value="27 November 2026" size="16"></span>
+              </label>
+              <label class="bd-field">
+                <span>Reason for boarding</span>
+                <span class="bd-chevron"><select name="reason">
+                  <option>Vacation / Travel</option>
+                  <option>Work trip</option>
+                  <option>Medical reason</option>
+                  <option>Other</option>
+                </select></span>
+              </label>
+              <label class="bd-field">
+                <span>Contact while away</span>
+                <input type="tel" name="contact" value="(503) 555-0148">
+              </label>
+
+              <label class="bd-field bd-full bd-instructions">
+                <span>Feeding, medication &amp; care instructions</span>
+                <textarea name="instructions" rows="2">Dry food twice daily, at 8 am and 6 pm. No current medication.
+Cookie enjoys short walks and is comfortable around other dogs.</textarea>
+              </label>
+
+              <div class="bd-field bd-full bd-record">
+                <span id="record-label">Current vaccination record</span>
+                <div class="bd-upload">
+                  <span class="bd-file-name">✓&nbsp; Cookie-vaccination-record.pdf</span>
+                  <span class="bd-file-meta">Uploaded · PDF</span>
+                  <label class="bd-replace">Replace
+                    <input type="file" name="record" accept=".pdf" aria-describedby="record-label">
+                  </label>
+                </div>
+              </div>
+
+              <label class="bd-field">
+                <span>Emergency contact name</span>
+                <input type="text" name="emergency_name" value="Shaswati Mallik">
+              </label>
+              <label class="bd-field">
+                <span>Emergency contact phone</span>
+                <input type="tel" name="emergency_phone" value="+8801555987865">
+              </label>
+            </div>
+          </form>
+
+          <div class="bd-actions">
+            <button class="bd-btn bd-btn-outline" type="submit" form="boarding-form" name="action" value="draft">Save draft</button>
+            <button class="bd-btn bd-btn-primary" type="submit" form="boarding-form" name="action" value="submit">Submit boarding request</button>
+          </div>
+        </div>
+
+        <div class="bd-side-column">
+          <section class="bd-card bd-summary">
+            <h2>Cookie’s stay</h2>
+            <p class="bd-tagline">A familiar routine. A caring team.</p>
+            <dl>
+              <div><dt>Shelter</dt><dd>Happy Tails Shelter</dd></div>
+              <div><dt>Drop-off</dt><dd>20 Nov 2026</dd></div>
+              <div><dt>Pick-up</dt><dd>27 Nov 2026</dd></div>
+              <div><dt>Duration</dt><dd><strong>7 nights</strong></dd></div>
+              <div><dt>Request status</dt><dd class="bd-pending">Not submitted</dd></div>
+            </dl>
+            <p class="bd-note">Availability and any fees are confirmed by the shelter before you book.</p>
+          </section>
+
+          <section class="bd-card bd-next-steps">
+            <h2>What happens next?</h2>
+            <ol>
+              <li>Send your boarding request.</li>
+              <li>The shelter checks dates and care needs.</li>
+              <li>Receive confirmation and drop-off details.</li>
+            </ol>
+            <p class="bd-follow">Follow the status in My boarding requests.</p>
+            <p class="bd-urgent">Need urgent care? Contact the shelter directly.</p>
+          </section>
+        </div>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
